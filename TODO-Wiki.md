@@ -1,0 +1,1 @@
+Document types accepted (application/json or x-www-form-encoded)
